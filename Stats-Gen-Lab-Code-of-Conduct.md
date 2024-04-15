@@ -1,10 +1,3 @@
----
-author:
-- Eryn McFarlane
-date: July 2023
-title: Lab Code of Conduct
----
-
 ## Expectations you can have of me
 
 -   To support your development as a researcher - this means that I will
