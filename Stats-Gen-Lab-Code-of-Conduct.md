@@ -24,7 +24,7 @@
     bring cake (or coffee, or fudge, or art supplies, or whatever we
     need to dust ourselves off after our mistakes and keep going).
 
-## Expectations I have of you {#expectations-i-have-of-you .unnumbered}
+## Expectations I have of you
 
 -   Treat research as your job - this means that I expect you to work
     hard, be engaged and be professional
@@ -266,33 +266,22 @@ Thou shalt:
 
 -   Format data cleanly, in a flat format that can be saved as ASCII
     text in a .csv, .tsv, .txt or similar
-
 -   Use conditional formatting for the initial data entry when possible
     to reduce formatting and data entry errors
-
 -   Use a \"Comments\" or \"Notes\" field to express uncertainty - no
     question marks, \"maybe\"s, etc. in actual data entry columns
-
 -   Use version control \[e.g. github!\], keep a master version up to
     date, always update the master version rather than creating your own
     special sub-version for each use
-
 -   Subset reproducibly using R or Unix, not by point-and-click in Excel
-
 -   Save original datasheets, both as paper copies and scanned to PDF
-
 -   Save GPS points WITH original data at the time of original data
     entry
-
 -   Use unique IDs for individuals
-
 -   Use the same format for each individual ID
-
 -   Enter \"NA\" when an entry has no information, rather than leaving
     it blank
-
 -   Save dates as 3 columns, not 1: Month, day, year
-
 -   Do QA/QC - plot histograms, scatter plots, or box plots, check for
     outlier values, check dimensions of data, check that data format is
     correct, use unique() to find typos in character fields, use
@@ -303,17 +292,12 @@ Thou shalt:
 Thou shalt not:
 
 -   Use spaces in column headers
-
 -   Use spaces in file or directory names - Use punctuation in column
     headers
-
 -   Use colors, font, or bolding to convey any meaning whatsoever
-
 -   Include question marks to indicate uncertainty - this should go in a
     \"Notes\" field
-
 -   Use duplicate IDs for individuals, even in different projects or
     different years
-
 -   Do any analysis whatsoever within Excel. Excel and Google Sheets are
     for data entry, not analysis.
