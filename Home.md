@@ -58,6 +58,7 @@ You can use Markdown syntax to format your content in the Wiki. Here are some co
 
 
 ## Step 5: Adding Images to a page
+Here's a page describing how to add images to github wikis - I have already made an 'images' folder for us in this repository.
 
 [How to add images](https://gist.github.com/TT--/14260aef6c0e31fca5b37e7cb3c53020)
 
