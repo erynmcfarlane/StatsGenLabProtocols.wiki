@@ -55,7 +55,12 @@ You can use Markdown syntax to format your content in the Wiki. Here are some co
     ```
     ```
 
-## Step 5: Creating Links Between Pages
+
+## Step 5: Adding Images to a page
+
+[How to add images](https://gist.github.com/TT--/14260aef6c0e31fca5b37e7cb3c53020)
+
+## Step 6: Creating Links Between Pages
 
 You can link one Wiki page to another using a special syntax. Wrap the page title in square brackets.
 
