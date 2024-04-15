@@ -5,7 +5,7 @@ date: July 2023
 title: Lab Code of Conduct
 ---
 
-# Expectations you can have of me {#expectations-you-can-have-of-me .unnumbered}
+## Expectations you can have of me
 
 -   To support your development as a researcher - this means that I will
     help you to ask good questions, and work out how best to answer them
@@ -31,7 +31,7 @@ title: Lab Code of Conduct
     bring cake (or coffee, or fudge, or art supplies, or whatever we
     need to dust ourselves off after our mistakes and keep going).
 
-# Expectations I have of you {#expectations-i-have-of-you .unnumbered}
+## Expectations I have of you {#expectations-i-have-of-you .unnumbered}
 
 -   Treat research as your job - this means that I expect you to work
     hard, be engaged and be professional
@@ -60,7 +60,7 @@ title: Lab Code of Conduct
     job too, and will certainly make mistakes!), towards your labmates
     and your other colleagues. We're all in this together.
 
-# Expectations labmates can have of each other {#expectations-labmates-can-have-of-each-other .unnumbered}
+## Expectations labmates can have of each other
 
 -   A collaborative attitude. Research is a team sport, and the more we
     help each other, the more we will all get done. For example, reading
@@ -87,9 +87,9 @@ title: Lab Code of Conduct
     to know the answer. We all start with an empty script at some point,
     never be afraid to ask for help!
 
-# Safety {#safety .unnumbered}
+## Safety
 
-## Well Being {#well-being .unnumbered}
+### Well Being {#well-being .unnumbered}
 
 Academia, from undergrad to faculty, is a marathon not a race. We will
 do our best work when we take care of ourselves, and can come to work
@@ -108,7 +108,7 @@ energized and engaged.
 -   If you need more than 2-3 sick days, please let me know so we can
     make arrangements if needed, and so that I'm not worried about you.
 
-## Field Safety {#field-safety .unnumbered}
+### Field Safety
 
 As PI, I have a responsibility to make my research group both safe and
 accessible. Together, will develop a 'field safety manual', developed as
@@ -130,20 +130,22 @@ good working order prior to trips. Part of your responsibility is to 1)
 treat gear well when you're in the field and using it, and 2) let me
 know if anything has worn down and needs to be replaced.
 
-## Lab Safety {#lab-safety .unnumbered}
-
+### Lab Safety 
 TBD
+Will include 
+- only working in the lab during regular work hours, so there are folks around if help is needed
+- keeping the biosafety permit in the lab up to date (this is an Eryn Responsiblity)
+- feeling comfortable saying 'I don't know how to do this!'
+- feeling comfortable saying 'I think I messed up.'
 
-# Communication {#communication .unnumbered}
 
-## Internal communication {#internal-communication .unnumbered}
+## Internal communication 
 
 -   meetings: Our lab will have regular, weekly lab meetings. In
     addition, I will have regular 1:1 meetings with each member, at the
     frequency (often once a week, possibly once every two weeks) that is
     appropriate for your success. For each meeting someone (decided on
-    beforehand!) will bring an agenda, and someone (decided on
-    beforehand!) will take notes.
+    beforehand!) will bring an agenda.
 
 -   phone: is the best way to get me in an emergency. If there is a
     dangerous incident in the lab or the field, please call me
@@ -170,9 +172,9 @@ TBD
     give me two weeks with any draft to return to you with comments, and
     two weeks advance notice to write references letters.
 
-## External Communication {#external-communication .unnumbered}
+## External Communication
 
-### Authorship {#authorship .unnumbered}
+### Authorship
 
 One of the goals of scientific research is to communicate it to the rest
 of the field. This means that we will often try to publish our work in
@@ -195,7 +197,7 @@ However, there could well be papers that are side projects (for example)
 that I am not involved in, on which I will not include myself as an
 author.
 
-### Conferences {#conferences .unnumbered}
+### Conferences
 
 Conferences are important to get feedback on your ideas, network with
 your peers, and find new people you'd like to work with in the future.
@@ -213,7 +215,7 @@ attended virtually, there are local conferences, or we can work to find
 funding or care to make attendance possible (e.g. funding for additional
 hours of dependent care, or conferences with available childcare).
 
-# Work/Life balance (finding what works for you) {#worklife-balance-finding-what-works-for-you .unnumbered}
+## Work/Life balance (finding what works for you)
 
 -   I commute - can expect me to be on campus 2-3 days a week, depending
     on my teaching
@@ -237,7 +239,7 @@ hours of dependent care, or conferences with available childcare).
     during the Uni's operating hours, field work is never done alone),
     and with a recognition that drop ins on me (or your lab colleagues)
     in my office or slack are more likely to be successful during
-    weekdays. Finally, with the exception of field work, I never work on
+    weekdays. Finally, with the occasional exception of field work, I never work on
     weekends, and will never expect you to work on weekends. If
     fieldwork happens over a weekend, I will expect you to make sure to
     take some R&R during the week. Burn out is real, and insidious, and
@@ -261,11 +263,11 @@ hours of dependent care, or conferences with available childcare).
     you're comfortable with; this would just let me know not to expect
     you, for whatever time you need.
 
-# Resolving Conflicts {#resolving-conflicts .unnumbered}
+## Resolving Conflicts {#resolving-conflicts .unnumbered}
 
 TBD - necessary?
 
-# Liz's Laws on Data Management and Analyses {#lizs-laws-on-data-management-and-analyses .unnumbered}
+## Liz's Laws on Data Management and Analyses (Liz is a beloved friend-of-the-lab that some of you know, and all of you will hear about)
 
 Thou shalt:
 
@@ -304,7 +306,7 @@ Thou shalt:
     length(unique()) to check that there are the right numbers of things
     (i.e., number of individuals)
 
-\
+
 Thou shalt not:
 
 -   Use spaces in column headers
