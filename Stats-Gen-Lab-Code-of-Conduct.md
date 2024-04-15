@@ -1,6 +1,6 @@
 ## Expectations you can have of me
 
--   To work to keep you safe. This means that I will work to foster a safe environment which celebrates folks from all backgrounds, religions, ethnicities, races, sexual orientations, gender expressions and abilities, to name a few.
+-   To work to keep you safe. This means that I will work to foster a safe environment which celebrates folks from all backgrounds, races, ethnicities, religions, sexual orientations, gender expressions and abilities.
 -   To support your development as a researcher - this means that I will
     help you to ask good questions, and work out how best to answer them
 -   To support your development as a statistical geneticist - this means
