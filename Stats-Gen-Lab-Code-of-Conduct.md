@@ -1,24 +1,19 @@
 ## Expectations you can have of me
 
+-   To work to keep you safe. This means that I will work to foster a safe environment which celebrates folks from all backgrounds, religions, ethnicities, races, sexual orientations, gender expressions and abilities, to name a few.
 -   To support your development as a researcher - this means that I will
     help you to ask good questions, and work out how best to answer them
-
 -   To support your development as a statistical geneticist - this means
     that I will help you to learn field, lab and statistical skills,
     which you will be able to take to your future positions
-
 -   Frequent, constructive feedback on writing (English and code)
-
 -   Financial support for project expenses, and a stipend (grad
     students) or salary (postdocs, technicians etc).
-
 -   Career development support, including for your next steps in
     industry, academic or government careers
-
 -   advice, support and some funding (or help finding funding) for
     conferences
-
--   kindness, grace and good humor - this means that I will expect you
+-   kindness, grace and good humour - this means that I will expect you
     to make mistakes, help you to fix them, and make fewer in the
     future, and reassure you that they happen to everyone. And I will
     bring cake (or coffee, or fudge, or art supplies, or whatever we
@@ -28,27 +23,20 @@
 
 -   Treat research as your job - this means that I expect you to work
     hard, be engaged and be professional
-
 -   Take responsibility for your project. Drive your research forward
     and be proactive. This includes working with me to write your
     proposal, timelines, and editing your timelines as needed.
-
 -   Ask questions, including of me, of your labmates, and of the
     scientific literature. There are no bad or silly questions, as long
     as we are respectful to each other.
-
 -   Work to improve your writing and computational skills
-
 -   Publish peer reviewed papers (with my help)
-
 -   Ask for help when you need it, or are stuck. Grad school is time
     limited - it is better to ask for help (or ask to be pointed toward
     help) than to spend a lot of time on a problem that could be quickly
     solved with some more expertise.
-
 -   Come to me promptly with mistakes. Mistakes are expected and are
     easier to solve together.
-
 -   Some more kindness and grace, both towards me (I am brand new at my
     job too, and will certainly make mistakes!), towards your labmates
     and your other colleagues. We're all in this together.
@@ -61,7 +49,6 @@
     stronger when I get to see (and edit them). Brainstorming ideas, or
     methods, will lead to better research. This can be done formally,
     such as in our lab meetings, or informally, such as at your desks.
-
 -   Help with fieldwork. Fieldwork can never be done alone (see Safety)
     which means that sometimes you will be expected to help with
     fieldwork that isn't directly related to your project. Authorship is
@@ -69,12 +56,10 @@
     nature to it. Finally, fieldwork is fun, and helping each other with
     field work is one way to build skills that you might not get with
     your own project.
-
 -   Help with lab work: You will quickly realize that lab work is not my
     forte. While I will do some lab work, and will certainly help with
     large batches, it is more likely that you learn from your lab mates
     (who are likely to have more experience than I do).
-
 -   Help with code. This might include sharing scripts, helping to
     proofread code, or answering quick questions on slack if you happen
     to know the answer. We all start with an empty script at some point,
@@ -82,7 +67,7 @@
 
 ## Safety
 
-### Well Being {#well-being .unnumbered}
+### Well Being 
 
 Academia, from undergrad to faculty, is a marathon not a race. We will
 do our best work when we take care of ourselves, and can come to work
@@ -256,9 +241,6 @@ hours of dependent care, or conferences with available childcare).
     you're comfortable with; this would just let me know not to expect
     you, for whatever time you need.
 
-## Resolving Conflicts {#resolving-conflicts .unnumbered}
-
-TBD - necessary?
 
 ## Liz's Laws on Data Management and Analyses (Liz is a beloved friend-of-the-lab that some of you know, and all of you will hear about)
 
