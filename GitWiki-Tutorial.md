@@ -1,5 +1,3 @@
-# GitWiki Tutorial
-
 ## Introduction
 
 GitHub Wikis are repositories within repositories that allow you to create and share detailed documentation for your project. For the Stats Gen Lab, we will use one Repository just for all of our protocols, tutorials, etc, to keep everything in once place. This also makes is possible for folks to download everything at one time.
