@@ -33,6 +33,7 @@ You can use Markdown syntax to format your content in the Wiki. Here are some co
   - `# Heading 1`
   - `## Heading 2`
   - `### Heading 3`
+
 - **Lists**:
   - Unordered list: Use `*`, `+`, or `-` followed by a space for each item.
     - Example:
@@ -42,12 +43,9 @@ You can use Markdown syntax to format your content in the Wiki. Here are some co
     - Example:
       - `1. Item 1`
       - `2. Item 2`
+
 - **Links**: Create links using `[link text](URL)`.
   - Example: `[GitHub](https://github.com)` [GitHub](https://github.com)
-- **Images**: Embed images using `![alt text](URL)`.
-  - Example: ![Consulting Logo](/images/deer_reddeer.png)
-
-![Consulting Logo](/images/deer_reddeer.png)
 
 - **Code blocks**:
   - Inline code: Use backticks `` `code` ``.
