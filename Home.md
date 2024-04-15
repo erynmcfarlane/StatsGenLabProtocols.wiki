@@ -54,7 +54,7 @@ You can use Markdown syntax to format your content in the Wiki. Here are some co
     ```python
     print("It's probably drift!")
     ```
-    ```
+  
 
 
 ## Step 5: Adding Images to a page
