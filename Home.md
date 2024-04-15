@@ -43,9 +43,9 @@ You can use Markdown syntax to format your content in the Wiki. Here are some co
       - `1. Item 1`
       - `2. Item 2`
 - **Links**: Create links using `[link text](URL)`.
-  - Example: `[GitHub](https://github.com)`
+  - Example: `[GitHub](https://github.com)` [GitHub](https://github.com)
 - **Images**: Embed images using `![alt text](URL)`.
-  - Example: `![Consulting Logo](images/deer_reddeer.png)`
+  - Example: `![Consulting Logo](images/deer_reddeer.png)` ![Consulting Logo](images/deer_reddeer.png)
 - **Code blocks**:
   - Inline code: Use backticks `` `code` ``.
   - Code block: Use triple backticks to create a code block with language syntax highlighting.
