@@ -1,8 +1,4 @@
----
-title: "Map tutorial"
-output: html_document
-date: "2024-04-16"
----
+
 
 ### **Part 1 basic maps without google api**
 #This is an example with Toronto roads
