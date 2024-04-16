@@ -10,4 +10,4 @@ library(ggplot2)
 
 will complete in the near future !
 
-tbc: meta tutorial, meta-regression, bubble plots in ggplot 
+tbc: meta tutorial, forest plots, meta-regression, bubble plots in ggplot 
