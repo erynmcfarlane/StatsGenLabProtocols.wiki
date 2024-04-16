@@ -1,8 +1,10 @@
-# install and load package 
+# install and load packages
 
 ```
 install.packages("meta")
+install.packages("ggplot2")
 library(meta)
+library(ggplot2)
 ```
 
 
