@@ -1,7 +1,7 @@
 
 
 ### **Part 1 basic maps without google api**
-# This is an example with Toronto roads
+### This is an example with Toronto roads
 
 ```#install packages
 install.packages(("osmdata"))
