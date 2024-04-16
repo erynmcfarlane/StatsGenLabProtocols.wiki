@@ -76,7 +76,7 @@ map.ex
 
 
 ##mapto works
-mapto1 <- get_map (location=c(lon=mean(map$Longitude), lat=mean(map$Latitude)), zoom =10, scale=1)
+mapto1 <- get_map (location=c(lon=mean(map.ex$Longitude), lat=mean(map.ex$Latitude)), zoom =10, scale=1)
 ggmap(mapto1)
 
 
