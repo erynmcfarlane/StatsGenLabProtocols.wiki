@@ -57,7 +57,7 @@ Toronto_2
 ggmap(Toronto_2)
 ```
 
-# ** Part 3 Map with Points** 
+# **Part 3 Map with Points** 
 
 ### You can also add points to your maps, for example:
 
