@@ -1,6 +1,6 @@
 
 
-# **Part 1 basic maps without google api**
+# **Part 1 basic maps without Google api**
 ### This is an example with Toronto roads
 
 ```#install packages
