@@ -62,7 +62,8 @@ ggmap(Toronto_2)
 
 ### You can also add points to your maps, for example:
 
-```#set working directory 
+```
+#set working directory 
 setwd("")
 library(ggplot2)
 library(ggmap)
