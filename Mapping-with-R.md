@@ -3,7 +3,8 @@
 # **Part 1 basic maps without Google api**
 ### This is an example with Toronto roads
 
-```#install packages
+``` 
+#install packages
 install.packages(("osmdata"))
 install.packages(("tidyverse"))
 install.packages("ggmap")
