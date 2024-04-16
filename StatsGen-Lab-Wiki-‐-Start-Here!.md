@@ -1,7 +1,5 @@
 ## Welcome to the StatsGenLab wiki!
 
-![](../images/deer_reddeer.png)
-
 This is the place to put protocols and other shared documents for the StatsGen Lab at York University.
 
 These documents are all 'working' documents, which means that it's acceptable to 'pull' to your local computer, update the documents, 'commit' your changes (or 'add') and 'push' back to the wiki. This will make a time stamped, version controlled history of these documents as we go. 
