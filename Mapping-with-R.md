@@ -1,6 +1,6 @@
 
 
-### **Part 1 basic maps without google api**
+# **Part 1 basic maps without google api**
 ### This is an example with Toronto roads
 
 ```#install packages
@@ -38,8 +38,8 @@ torontomap1<-ggplot()+
 torontomap1
 ```
 
-### **Part 2 making a map of Toronto using Google**
-# This will provide a basic Toronto map
+# **Part 2 making a map of Toronto using Google**
+### This will provide a basic Toronto map
 
 ```library(ggmap)
 
@@ -57,9 +57,9 @@ Toronto_2
 ggmap(Toronto_2)
 ```
 
-### Part 3 Map with Points 
+# ** Part 3 Map with Points** 
 
-You can also add points to your maps, for example:
+### You can also add points to your maps, for example:
 
 ```#set working directory 
 setwd("")
