@@ -1,4 +1,9 @@
-## Demo on Cedar and Compute Canada
+## PowerPoint about Compute Canada
+
+[Big Time Computing.pptx](https://github.com/erynmcfarlane/StatsGenLabProtocols/files/14998927/Big.Time.Computing.pptx)
+
+
+## Demo on Cedar 
 
 _StatsGen Lab Meeting, March 19th, 2024 -- by Amanda Meuser_
 
