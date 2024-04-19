@@ -68,7 +68,7 @@ You can link one Wiki page to another using a special syntax. Wrap the page titl
 
 This will create a hyperlink that points to another page in your Wiki.
 
-## Step 6: Viewing Page History
+## Step 7: Viewing Page History
 
 1. Navigate to a page in the Wiki.
 2. Click the **History** button at the top-right corner of the page.
