@@ -12,6 +12,6 @@ https://docs.google.com/spreadsheets/d/1i1opjABjKlnYr8vLKli01mFg2Rp386hwG71BKtpY
 
 ## Google Drive
 
-QUBS Data, including Qubit data on completed extractions:
+QUBS Data, including Qubit data on completed extractions, barcode layout file, and plating information:
 https://drive.google.com/drive/folders/1UG6Tm5cR1D7DZi73ogAXsmaZZZDOschE?usp=sharing
 
