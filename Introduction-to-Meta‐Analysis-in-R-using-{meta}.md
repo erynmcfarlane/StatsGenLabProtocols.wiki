@@ -110,6 +110,6 @@ ggplot(metareg_df, aes(x = cont_covar, y = TE, size = w.random, colour = studlab
   theme_light()
 ```
 
-### note: unfortunately i have not figured out a way to backtransform the y-axis from log odds ratio to odds ratio without messing up the scale, any solutions are very welcome!
+### _note: unfortunately i have not figured out a way to backtransform the y-axis from log odds ratio to odds ratio without messing up the scale, any solutions are very welcome!_
 
 ## aaaand now we're done! :)
