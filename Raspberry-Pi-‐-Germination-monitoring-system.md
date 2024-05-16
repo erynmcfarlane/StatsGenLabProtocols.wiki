@@ -1,21 +1,38 @@
-I haven't written this up yet but it will be here eventually!
+## Shell script for taking and uploading photos
 
-Here is a script which takes a picture from the raspberry pi once a day (minus the 21 seconds for it to warm up):
-Save this as a .sh script, which can then be run in terminal as ./camera24.sh (or something like that).
+This shell script takes a photo using the rpicam library, then uses rclone to upload the photo to Google Drive
 
-```bash
-#!/bin/bash
+```
+#shell script for taking a picture using Raspberry Pi #1 and uploading it to Google drive
 
-###script sleeps for 24 hours before it runs
-
-while sleep 86379; do
-date=$(date +"%Y-%m-%d-%H.%M.%S")
+#set naming and destination parameters
+date=$(date + "%Y-%m-%d-%H.%M.%S")
 extension="jpg"
 new_filename=${date}.${extension}
-destination_path=""/home/jleblanc/Pictures/testfolder"/${new_filename}"
-# take a picture using libcamera, save it with a datename-based file name
-rpicam-still -o $destination_path
-#sync the picture to my google drive with rclone
-rclone copy /Pictures/testfolder TestDrive:rpipics/Camera1
-done
+
+#take a picture with rpicam-still, save it with a datetime-based filename
+rpicam-still -o /home/jleblanc/Pictures/Pi1-Pics/${new_filename}
+
+#copy that picture to google drive using rclone
+rclone copy /home/jleblanc/Pictures/Pi1-Pics PiDrive1:RPi-Stuff/Pi1-Pics
 ```
+**Notes**
+* The naming parameters set each photo file to be named with the date and time it was taken.
+* rclone copy copies all files contained within a specified folder (/path/to/folder) to a remote (Google Drive) specified by Name of Remote on rclone:Folder
+* rclone copy does not copy over files with matching names (i.e. it won't double up on files that are already uploaded)
+* The names of the folder pathways and remote drive will be specific to the user and the raspberry pi configuration
+
+## crontab for executing the shell script at a set interval
+
+
+```
+* * * * * /bin/bash -c "/home/jleblanc/Scripts/RP1-shell.sh > /home/jleblanc/Scripts/RP1-shell.log 2>&1"
+```
+ 
+**Notes**
+* The /bin/bash command tells cron to execute the shell script using bash, which is important for correctly executing rpicam and rclone commands
+* The time interval at which the photo is taken is set by adjusting the asterisks, which correspond to Minute/Hour/Day of Month/Month/Day of Week
+  * Leaving all asterisks as-is (i.e. * * * * *) indicates that the task should be executed every minute of every hour of every day...etc.
+  * e.g. 30 5 * * * indicates for the task to be executed at 05:30 every day
+  * e.g. 0 12 * * 1 indicates to execute at 12:00 every Monday
+* You need to indicate the absolute path of the script you want to execute; cron has different defaults for HOME directory and file PATHs 
