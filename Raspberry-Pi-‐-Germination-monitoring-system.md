@@ -1,6 +1,7 @@
 I haven't written this up yet but it will be here eventually!
 
 Here is a script which takes a picture from the raspberry pi once a day (minus the 21 seconds for it to warm up):
+Save this as a .sh script, which can then be run in terminal as ./camera24.sh (or something like that).
 
 ```bash
 #!/bin/bash
