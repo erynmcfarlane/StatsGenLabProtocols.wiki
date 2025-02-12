@@ -1,5 +1,5 @@
 # First steps
-##Decompressing .ora files
+## Decompressing .ora files
 
 When we get libraries back from Sick kids, they come as a .fastq.ora file that needs to be decompressed before we can demultiplex.
 
@@ -12,8 +12,11 @@ orad -d --gz Library.fastq.ora --ora-reference ~/Downloads/orad_2_6_1/oradata/
 
 ```
 
-You will either need to have added the orda (DRAGEN) software to your bin to make this work, or you will need to reference where it lives (i.e. in downloads). 
+You will either need to have added the orda (DRAGEN) software to your bin to make this work, or you will need to reference where it lives (i.e. in downloads).
+
 -d decompression
+
 --gz decompress in gz format
+
 --ora-reference tells the software where the ordata references are. Our data will be compressed with homo sapiens reference, because this is how sick kids does this so that they can put multiple libraries on the lane. I've been reassured that this shouldn't result in a loss of data. 
 
