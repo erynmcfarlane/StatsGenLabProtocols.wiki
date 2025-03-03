@@ -20,3 +20,6 @@ You will either need to have added the orda (DRAGEN) software to your bin to mak
 
 --ora-reference tells the software where the ordata references are. Our data will be compressed with homo sapiens reference, because this is how sick kids does this so that they can put multiple libraries on the lane. I've been reassured that this shouldn't result in a loss of data. 
 
+## Bioinformatics Pipeline document created by Amanda Meuser
+[Bioinformatics_Pipelines.pdf](https://github.com/user-attachments/files/19060156/Bioinformatics_Pipelines.pdf)
+
