@@ -3,8 +3,8 @@
 * First advisory meeting - Done by end of 1st semester
     * Present research project
     * send proposal ahead of time
-    * TD1 form can be filled out at this time
-    * mach form for first meeting will be filled out at this meeting
+    * [TD1 form](https://github.com/user-attachments/files/19492379/TD1-Thesis-and-Dissertation-Proposal-Form-2025-01-31.pdf) can be filled out at this time
+    * [mach form](https://forms.office.com/pages/responsepage.aspx?id=GBNTNBFw1E-H8KQ4FsSb0GRx-QKSZalIqEemIYnB0EpUOEs2NFJYTFozTk9ZN1c5TUhTV1RRSk1XNC4u&route=shorturl) for first meeting will be filled out at this meeting
 * Final proposal submission approved by Anne Marie Ridley and Jean-Paul Paluzzi (GPD) as well as committee members 
 
 * Second advisory meeting - Done by end of 2nd semester
