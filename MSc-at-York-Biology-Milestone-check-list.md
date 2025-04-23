@@ -1,3 +1,5 @@
+# A lot of this information can be found here: [guidelines, policies and forms](https://www.yorku.ca/gradstudies/biology/current-students/guidelines-policies-forms/)
+
 * Form an advisory committee - two members from the department of Biology - Done by Nov 1st (if started in Fall). 
 * Write a proposal for committee - Done by end of 1st semester
 * First advisory meeting - Done by end of 1st semester
