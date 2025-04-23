@@ -11,3 +11,6 @@
 
 * Second advisory meeting - Done by end of 2nd semester
     * Present progress report to committee
+    * Need to send a written progress report at least one week prior to the meeting!
+
+
