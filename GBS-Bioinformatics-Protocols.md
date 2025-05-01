@@ -18,7 +18,19 @@ You will either need to have added the orda (DRAGEN) software to your bin to mak
 
 --gz decompress in gz format
 
---ora-reference tells the software where the ordata references are. Our data will be compressed with homo sapiens reference, because this is how sick kids does this so that they can put multiple libraries on the lane. I've been reassured that this shouldn't result in a loss of data. 
+--ora-reference tells the software where the ordata references are. Our data will be compressed with homo sapiens reference, because this is how sick kids does this so that they can put multiple libraries on the lane. I've been reassured that this shouldn't result in a loss of data.
+
+## Moving the library to compute canada
+Once you've downloaded the library from sick kids (and either before or after you've decompressed it), you'll have to transfer it to compute canada. The easiest way to do this is using rsync (but see more directions and options here: [transferring data](https://docs.alliancecan.ca/wiki/Transferring_data)).
+
+From within the folder where the library is, this will look like this:
+
+```
+rsync -avzh --no-g --no-p Library1-Mouse_Fescue_S1_L008_R1_001.fastq.ora mcfarlas@cedar.computecanada.ca://home/mcfarlas/projects/def-mcfarlas/GBS_libraries
+
+```
+
+## Unzipping the .fastq.gz 
 
 ## Bioinformatics Pipeline document created by Amanda Meuser
 [Bioinformatics_Pipelines.pdf](https://github.com/user-attachments/files/19060156/Bioinformatics_Pipelines.pdf)
