@@ -77,6 +77,8 @@ sabre se -f input_file.fastq -b barcode_data.txt -u unknown_barcode.fastq
 
 -u is the unknown output, specifically where the reads with no barcodes will go. We will have a lot of these because we've done pairend sequencing, but we only have a barcode on one side (the EcoRI end). This means that half of our reads aren't barcoded and get jettisoned.
 
+Probably we won't run this using an [interactive job](https://github.com/erynmcfarlane/StatsGenLabProtocols/wiki/Bash-Tutorial-on-Compute-Canada) ([remember that there are interactive and batch jobs](https://docs.alliancecan.ca/wiki/Running_jobs)), but using a [slurm script](https://github.com/erynmcfarlane/StatsGenLabProtocols/wiki/Using-ComputeCanada-to-run-intensive-R-scripts). 
+
 
 # Additional Resources
 ## Bioinformatics Pipeline document created by Amanda Meuser
