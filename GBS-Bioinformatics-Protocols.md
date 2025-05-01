@@ -1,4 +1,7 @@
-# First steps
+# GBS protocols
+This is a place to describe how and why each step is done for our [GBS](https://github.com/erynmcfarlane/StatsGenLabProtocols/wiki/What-is-GBS%3F) bioinformatics. This is very liberally taken from Liz Mandeville's GBS vignette and Amanda Meuser's Bioinformatics Protocol, but updated with tips and tricks specific to the StatsGen Lab at York. This is intended to be a working document, so please add to it as you discover things useful to our lab.
+
+# Data Management Steps
 ## Decompressing .ora files
 
 When we get libraries back from Sick kids, they come as a .fastq.ora file that needs to be decompressed before we can demultiplex.
@@ -24,6 +27,7 @@ You will either need to have added the orda (DRAGEN) software to your bin to mak
 Once you've downloaded the library from sick kids (and either before or after you've decompressed it), you'll have to transfer it to compute canada. The easiest way to do this is using rsync (but see more directions and options here: [transferring data](https://docs.alliancecan.ca/wiki/Transferring_data)).
 
 From within the folder where the library is, this will look like this:
+NB: For the StatsGen Lab Eryn will almost always do this step, as she will set the permissions for the library once it's on cedar.
 
 ```
 rsync -avzh --no-g --no-p Library1-Mouse_Fescue_S1_L008_R1_001.fastq.ora mcfarlas@cedar.computecanada.ca://home/mcfarlas/projects/def-mcfarlas/GBS_libraries
@@ -31,6 +35,40 @@ rsync -avzh --no-g --no-p Library1-Mouse_Fescue_S1_L008_R1_001.fastq.ora mcfarla
 ```
 
 ## Unzipping the .fastq.gz 
+
+Once you have a .fastq.gz file on compute canada somewhere (probably cedar!), you want to unzip it so that you can use the .fastq file itself. This step really could take a while (first time I did this, it took at least an hour, but cedar was cranky and I was using York wifi, so who knows what normal looks like). 
+
+```
+gunzip filename.fastq.gz
+
+```
+
+After you've done this step, you can take a look at how many reads you have (which is the number of lines in your fastq file divided by 4 - if this doesn't make sense to you, make sure to take a look at what to expect in a [fastq file](https://en.wikipedia.org/wiki/FASTQ_format)). 
+
+# Demultiplexing
+
+The next step is to demultiplex your data. This is because we have pooled all of our data to sequence in one lane at a time. 
+We're going to use a program called [Sabre](https://github.com/najoshi/sabre) to do this. Sabre is available on compute canada.
+
+To use sabre you need a barcode file which is txt file where the first column is the barcode and the second column is the name of the individual fastq file you would like to make for that barcode/individual:
+
+For example:
+
+barcode1 barcode1_output_file.fastq
+barcode2 barcode2_output_file.fastq
+etc...
+
+To run single ended demultiplexing with sabre will look like this:
+
+```
+sabre se -f input_file.fastq -b barcode_data.txt -u unknown_barcode.fastq
+```
+
+-f is the input fastq file, which you have just unzipped above
+-b is the barcode file
+-u is the unknown output, specifically where the reads with no barcodes will go. We will have a lot of these because we've done pairend sequencing, but we only have a barcode on one side (the EcoRI end). This means that half of our reads aren't barcoded and get jettisoned. 
+
+
 
 ## Bioinformatics Pipeline document created by Amanda Meuser
 [Bioinformatics_Pipelines.pdf](https://github.com/user-attachments/files/19060156/Bioinformatics_Pipelines.pdf)
