@@ -71,7 +71,10 @@ sabre se -f input_file.fastq -b barcode_data.txt -u unknown_barcode.fastq
 -u is the unknown output, specifically where the reads with no barcodes will go. We will have a lot of these because we've done pairend sequencing, but we only have a barcode on one side (the EcoRI end). This means that half of our reads aren't barcoded and get jettisoned.
 
 
-
+# Additional Resources
 ## Bioinformatics Pipeline document created by Amanda Meuser
 [Bioinformatics_Pipelines.pdf](https://github.com/user-attachments/files/19060156/Bioinformatics_Pipelines.pdf)
+
+## Bioinformatics Vignette created by Liz Mandeville
+[bioinformatics_vignette_fall2020.pdf](https://github.com/user-attachments/files/20004043/bioinformatics_vignette_fall2020.1.pdf)
 
