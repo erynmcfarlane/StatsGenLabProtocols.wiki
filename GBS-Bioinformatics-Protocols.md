@@ -45,6 +45,13 @@ gunzip filename.fastq.gz
 
 After you've done this step, you can take a look at how many reads you have (which is the number of lines in your fastq file divided by 4 - if this doesn't make sense to you, make sure to take a look at what to expect in a [fastq file](https://en.wikipedia.org/wiki/FASTQ_format)). 
 
+You can look at the number of lines like this:
+
+```
+wc -l filename.fastq
+```
+It might also surprise you how long this takes.
+
 # Demultiplexing
 
 The next step is to demultiplex your data. This is because we have pooled all of our data to sequence in one lane at a time. 
