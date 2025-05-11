@@ -23,9 +23,9 @@
     a. Ensure to include weather, time, date, park name, land composition, description, coordinates and number of pedestrians
 
 ## What to write on the envelope:
-a. Date
-b. Time
-c. Name of Park ex. Neilson Fields
-d. ID of butterfly ex. NF1
-e. Coordinates of location
-f. Initials of individuals doing fieldwork
+* a. Date
+* b. Time
+* c. Name of Park ex. Neilson Fields
+* d. ID of butterfly ex. NF1
+* e. Coordinates of location
+* f. Initials of individuals doing fieldwork
