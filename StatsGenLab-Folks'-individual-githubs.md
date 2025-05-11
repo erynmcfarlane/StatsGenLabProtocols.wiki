@@ -2,6 +2,7 @@
 
 ## Current Members:
 Asal Ashtari [https://github.com/AsalAshtari](https://github.com/AsalAshtari)
+
 Santiago Arango [https://github.com/santiag2002](https://github.com/santiag2002)
 Amandeep Gill [https://github.com/aman1289](https://github.com/aman1289)
 Jenna LeBlanc [https://github.com/jm-leblanc](https://github.com/jm-leblanc)
