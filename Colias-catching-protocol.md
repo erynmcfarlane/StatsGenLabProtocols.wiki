@@ -1,4 +1,4 @@
-# _Colias _Protocol
+# *Colias* Protocol
 
 ## Check the weather for the week ahead of time and plan accordingly. Some base guidelines include:
 * Wind Speeds no higher than 10 km/h 
