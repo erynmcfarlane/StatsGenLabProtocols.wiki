@@ -68,7 +68,7 @@ etc...
 To run single ended demultiplexing with sabre will look like this:
 
 ```
-sabre se -f input_file.fastq -b barcode_data.txt -u unknown_barcode.fastq
+sabre se -f input_file.fastq -b barcode_data.txt -u unknown_barcode.fastq -m 2
 ```
 
 -f is the input fastq file, which you have just unzipped above
@@ -76,6 +76,8 @@ sabre se -f input_file.fastq -b barcode_data.txt -u unknown_barcode.fastq
 -b is the barcode file
 
 -u is the unknown output, specifically where the reads with no barcodes will go. We will have a lot of these because we've done pairend sequencing, but we only have a barcode on one side (the EcoRI end). This means that half of our reads aren't barcoded and get jettisoned.
+
+-m is the number of allowed mismatches. Note that Amanda Meuser used 2, I'm running down where this decision came from.
 
 Probably we won't run this using an [interactive job](https://github.com/erynmcfarlane/StatsGenLabProtocols/wiki/Bash-Tutorial-on-Compute-Canada) ([remember that there are interactive and batch jobs](https://docs.alliancecan.ca/wiki/Running_jobs)), but using a [slurm script](https://github.com/erynmcfarlane/StatsGenLabProtocols/wiki/Using-ComputeCanada-to-run-intensive-R-scripts). 
 
