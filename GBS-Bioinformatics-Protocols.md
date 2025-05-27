@@ -81,6 +81,9 @@ sabre se -f input_file.fastq -b barcode_data.txt -u unknown_barcode.fastq -m 2
 
 Probably we won't run this using an [interactive job](https://github.com/erynmcfarlane/StatsGenLabProtocols/wiki/Bash-Tutorial-on-Compute-Canada) ([remember that there are interactive and batch jobs](https://docs.alliancecan.ca/wiki/Running_jobs)), but using a [slurm script](https://github.com/erynmcfarlane/StatsGenLabProtocols/wiki/Using-ComputeCanada-to-run-intensive-R-scripts). 
 
+One thing to keep in mind is that we need just the unique identifier for sabre to work, not the entire barcode (which includes EcoRI and the Illumina primer). Also, the identifier needs to be the reverse complement of the unique identifier (thank you to Liz Mandeville for explaining this to me, and making us a key!). This means that the barcodes in your sabre barcodes file for demultiplexing should only be 8 - 10 basepairs long, not the entire barcode from the barcode plates file. 
+
+
 
 # Additional Resources
 ## Bioinformatics Pipeline document created by Amanda Meuser
