@@ -112,7 +112,7 @@ The first is using nextflow - this is probably my preference, because it is an o
 [bioinformatics_vignette_fall2020.pdf](https://github.com/user-attachments/files/20004043/bioinformatics_vignette_fall2020.1.pdf)
 
 ## Nextflow resources
-[Nextflow on Compute Canada](https://docs.alliancecan.ca/wiki/Nextflow)\\
-[Nextflow for Newcomers](https://training.nextflow.io/latest/hello_nextflow/)\\
+[Nextflow on Compute Canada](https://docs.alliancecan.ca/wiki/Nextflow)  
+[Nextflow for Newcomers](https://training.nextflow.io/latest/hello_nextflow/)  
 [Nextflow for Genomics](https://training.nextflow.io/latest/nf4_science/genomics/) Note - this isn't the pipeline we're going to use (we're going to use samtools and bcftools instead), but it gives an idea of how to do this all using Nextflow. 
 
