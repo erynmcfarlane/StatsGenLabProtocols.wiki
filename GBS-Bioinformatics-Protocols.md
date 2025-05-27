@@ -83,6 +83,25 @@ Probably we won't run this using an [interactive job](https://github.com/erynmcf
 
 One thing to keep in mind is that we need just the unique identifier for sabre to work, not the entire barcode (which includes EcoRI and the Illumina primer). Also, the identifier needs to be the reverse complement of the unique identifier (thank you to Liz Mandeville for explaining this to me, and making us a key!). This means that the barcodes in your sabre barcodes file for demultiplexing should only be 8 - 10 basepairs long, not the entire barcode from the barcode plates file. 
 
+# Alignment
+
+##Indexing
+
+The first step is that we need to index the reference genome. This only needs to be done once for each reference genome. Essentially, indexing will tell our alignment software where specific locations are in the genome (like the index in the back of a book). This makes alignment go faster. For a much better explanation, [read here.](https://pmbio.org/module-02-inputs/0002/04/01/Indexing/). 
+
+```
+bwa index /reference/genome/file.fa
+```
+
+Depending on your workflow, for example, if you're the first in the lab to work on your specific species, the indexing might be in a nextflow pipeline. Or, if you're working on a species that we've worked on before (as of right now, this doesn't apply to anyone), then you can skip this step and use the indexed genome that someone else has indexed. 
+
+## Alignment
+
+The next step is to align the reads for each individual to the reference genome to give each individual their own genome (extremely low coverage, we don't really consider or use this as a genome because so little is covered for GBS). This is computationally intensive because it needs to happen separately for each individual (pulling from the fastq files made in the demultiplexing step). 
+
+There are a couple of ways that we can do this. 
+
+The first is using nextflow - this is probably my preference, because it is an organized way to get each of the jobs launched for each individual. However, I'm not sure what this is going to do to priority. 
 
 
 # Additional Resources
@@ -91,4 +110,9 @@ One thing to keep in mind is that we need just the unique identifier for sabre t
 
 ## Bioinformatics Vignette created by Liz Mandeville
 [bioinformatics_vignette_fall2020.pdf](https://github.com/user-attachments/files/20004043/bioinformatics_vignette_fall2020.1.pdf)
+
+## Nextflow resources
+[Nextflow on Compute Canada](https://docs.alliancecan.ca/wiki/Nextflow)
+[Nextflow for Newcomers](https://training.nextflow.io/latest/hello_nextflow/)
+[Nextflow for Genomics](https://training.nextflow.io/latest/nf4_science/genomics/) Note - this isn't the pipeline we're going to use (we're going to use samtools and bcftools instead), but it gives an idea of how to do this all using Nextflow. 
 
