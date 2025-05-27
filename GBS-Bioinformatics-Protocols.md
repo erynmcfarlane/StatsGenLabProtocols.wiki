@@ -85,7 +85,7 @@ One thing to keep in mind is that we need just the unique identifier for sabre t
 
 # Alignment
 
-##Indexing
+## Indexing
 
 The first step is that we need to index the reference genome. This only needs to be done once for each reference genome. Essentially, indexing will tell our alignment software where specific locations are in the genome (like the index in the back of a book). This makes alignment go faster. For a much better explanation, [read here.](https://pmbio.org/module-02-inputs/0002/04/01/Indexing/). 
 
