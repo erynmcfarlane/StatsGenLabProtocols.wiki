@@ -82,7 +82,7 @@ We can delete this file with `rm`, and use `rm -r` for deleting directories. Be 
 
 To run jobs on the command line, we want to start an interactive session aka move to a compute node. These settings give us one hour and 4MB of memory.
 
-`srun --pty --account="rrg-emandevi" -t 0-01:00:00 --mem=4000 /bin/bash` (replace rrg-emandevi with Eryn's account name)
+`srun --pty --account="def-mcfarlas" -t 0-01:00:00 --mem=4000 /bin/bash` 
 
 We can now run scripts on the command line
 
