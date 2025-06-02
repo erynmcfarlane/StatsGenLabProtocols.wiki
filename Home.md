@@ -7,3 +7,5 @@ These documents are all 'working' documents, which means that it's acceptable to
 If the above paragraph is indecipherable to you (fair enough!), check out a tutorial on git and github [here](https://docs.github.com/en/get-started/start-your-journey/hello-world), with a tutorial for github via rstudio [here.](https://happygitwithr.com/rstudio-git-github)
 
 Remember, it's always okay to throw up your hands and say 'I have no idea how to do this!'. There is help available!
+
+Finally, Eryn has a standing zoom link, if you're meeting with her, [this is probably where you're meeting.](https://yorku.zoom.us/j/7601759455)
