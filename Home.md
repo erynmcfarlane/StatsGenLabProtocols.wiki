@@ -8,4 +8,4 @@ If the above paragraph is indecipherable to you (fair enough!), check out a tuto
 
 Remember, it's always okay to throw up your hands and say 'I have no idea how to do this!'. There is help available!
 
-Finally, Eryn has a standing zoom link, if you're meeting with her, [this is probably where you're meeting.](https://yorku.zoom.us/j/7601759455)
+Finally, Eryn has a standing zoom link. If you're meeting with her on zoom, [this is probably where you're meeting.](https://yorku.zoom.us/j/7601759455)
