@@ -108,11 +108,21 @@ good working order prior to trips. Part of your responsibility is to 1)
 treat gear well when you're in the field and using it, and 2) let me
 know if anything has worn down and needs to be replaced.
 
+#### Ticks 
+Ticks are part of doing lab work in Ontario. You can expect that if you're in the field, even if you're in a park in Toronto, that you will be exposed to ticks. There are ways to keep ourselves safe:
+* Long pants and long socks, with socks tucked into pants
+* Tick checks after field work. This means changing into street clothes, checking places on your body that ticks like (e.g. armpits, behind knees, hair lines and intimate areas). If you have long hair, consider shaking out your hair. 
+* Ticks can transmit Lyme disease. This means that if you have one attached to your skin, you need to carefully remove it, and ensure that the head is not left in.
+* If you have a tick that has been attached to your body for more than 36 hours, consider consulting your doctor.
+* be aware of the symptoms of Lyme disease, and if you see these symptoms after having been bit by a tick, please consult your doctor. 
+
+More information from the Ontario Government on Ticks can be found [here.](https://www.ontario.ca/page/tick-borne-diseases).
+
 ### Lab Safety 
 TBD
 Will include 
 - only working in the lab during regular work hours, so there are folks around if help is needed
-- keeping the biosafety permit in the lab up to date (this is an Eryn Responsiblity)
+- keeping the biosafety permit in the lab up to date (this is an Eryn Responsibility)
 - feeling comfortable saying 'I don't know how to do this!'
 - feeling comfortable saying 'I think I messed up.'
 
