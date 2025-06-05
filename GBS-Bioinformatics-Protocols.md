@@ -128,7 +128,7 @@ samtools index bwa/sampleID.sorted.bam
 
 # Variant Calling
 
-After alignment, sorting and indexing
+After alignment, sorting and indexing, it's time to bring all of the individuals files together again to call variants. This is when we look at all of the sequences, and find the SNPs that are both regularly called and sufficiently variable to be informative. 
 
 
 # Additional Resources
