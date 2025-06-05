@@ -103,6 +103,33 @@ There are a couple of ways that we can do this.
 
 The first is using nextflow - this is probably my preference, because it is an organized way to get each of the jobs launched for each individual. However, I'm not sure what this is going to do to priority. 
 
+The basic command for alignment using bwa is:
+
+```
+bwa mem -t 16 reference.fa sampleID.fq > bwa/sampleID.sam
+
+```
+
+To get this to work, the reference genome needs to have been indexed, and all of the other indexing files need to be in the folder with it. Additionally, this assumes that you've already made a bwa working directory inside your species directory.
+"-t" tell bwa how many threads to use. If this is in a shell script, this should match #SBATCH --ntasks-per-node=16 at the top of the script
+
+After alignment, you need to convert from sam to bam. This converts the sam file to a compress binary file. 
+
+```
+samtools view -b -S -o bwa/sampleID.bam bwa/sampleID.sam
+```
+
+Finally, we sort and index the bam files
+
+```
+samtools sort bwa/sampleID.bam -o bwa/sampleID.sorted.bam
+samtools index bwa/sampleID.sorted.bam
+```
+
+# Variant Calling
+
+After alignment, sorting and indexing
+
 
 # Additional Resources
 ## Bioinformatics Pipeline document created by Amanda Meuser
