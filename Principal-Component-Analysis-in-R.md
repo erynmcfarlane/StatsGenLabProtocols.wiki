@@ -4,6 +4,8 @@ My main guide for conducting a PCA using the below packages came from: https://w
 
 It goes into much more detail than I do and basically covers everything here. 
 
+[Intro to Factor Analysis and PCA.pdf](https://github.com/user-attachments/files/20894561/Intro.to.Factor.Analysis.and.PCA.pdf)
+
 ## load packages 
 
 ```
