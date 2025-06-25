@@ -23,7 +23,7 @@ iris_pca <- PCA(iris[,-5], scale.unit = TRUE, graph = FALSE)
 ```
 Here, we conduct the analysis using the iris dataset while omitting the column with our qualitative outcome variable (species) because those values cannot be included. However, this is still useful information! We can use this later when we visualize our PCA biplot.
 
-Note: you can set the graph argument to TRUE if you want to see a biplot with just the variables (vectors), but this does not show your data points (individual observations). 
+*Note: you can set the graph argument to TRUE if you want to see a biplot with just the variables (vectors), but this does not show your data points (individual observations).*
 
 ```
 iris_pca$eig 
@@ -40,7 +40,7 @@ A scree plot can be used to visualize the variation explained by successive prin
 
 Traditionally, you want to retain all the principal components whose eigenvalues >1. You can also make this judgement call by looking at the PC (x-axis) at which the line "levels off" (levelling off point - 1) to determine the amount of principal components that you want to retain in your analysis because they explain most of the variation in the data while keeping everything parsimonious (i.e. it's good enough!). There have been debates about which method is better but that is beyond my scope of knowledge. 
 
-Fun fact: a "scree" is a sloped mass of loose rocks at the base of a cliff, resembling how the line drops off in the plot.
+*Fun fact: a "scree" is a sloped mass of loose rocks at the base of a cliff, resembling how the line drops off in the plot.*
 
 # variable contributions 
 
