@@ -1,10 +1,10 @@
 # A short PCA tutorial in R using the iris dataset
 
-My main guide for conducting a PCA using the below packages came from: https://www.sthda.com/english/wiki/wiki.php?id_contents=7851 
-
-It goes into much more detail than I do and basically covers everything here. 
-
 [Intro to Factor Analysis and PCA.pdf](https://github.com/user-attachments/files/20894561/Intro.to.Factor.Analysis.and.PCA.pdf)
+
+My main guide for conducting a PCA using the below packages came from: https://www.sthda.com/english/wiki/wiki.php?id_contents=7851. It goes into much more detail than I do and basically covers everything here. 
+
+Additionally, this is a cool interactive visualization of how a dataset is transformed when running it through a PCA: https://setosa.io/ev/principal-component-analysis/. There is an example with two dimensions and also three dimensions (extra helpful because most brains short circuit at this point). 
 
 ## load packages 
 
