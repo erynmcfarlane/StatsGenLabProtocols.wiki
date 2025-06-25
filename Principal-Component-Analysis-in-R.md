@@ -33,7 +33,7 @@ iris_pca$var
 ``` 
 In the FactoMineR package, to view your PCA object, you need to also further specify what you would like to view with a $[insert specific thing]. If you just run the name of your object, a handy menu will pop up. I specified $eig to view the eigenvalues for the principal components and $var for the results for the outcome variables.
 
-# scree plot 
+## scree plot 
 
 ```
 fviz_eig(iris_pca, addlabels = TRUE)
@@ -44,7 +44,7 @@ Traditionally, you want to retain all the principal components whose eigenvalues
 
 *Fun fact: a "scree" is a sloped mass of loose rocks at the base of a cliff, resembling how the line drops off in the plot.*
 
-# variable contributions 
+## variable contributions 
 
 ```
 fviz_contrib(iris_pca, choice="var", axes = 1) 
@@ -55,7 +55,7 @@ We can also visualize the contribution of each variable to each principal compon
 
 Again, this is a nicer way of looking at the output from iris_pca$var that also organizes the contributions from highest to lowest. This is helpful when you have lots of outcome variables. 
 
-# plot on a biplot 
+## plot on a biplot 
 ```
 fviz_pca_biplot(iris_pca, 
                 col.var = "contrib",
@@ -66,7 +66,7 @@ Here, we visualize the results of the PCA in a biplot. This biplot has only two 
 
 Additionally, I added the argument col.var to colour code the vectors (variables) in the plot to visually represent that information. Another potentially helpful argument is "repel = TRUE" so the numerical labelling of each data points is offset such that there is no overlap. However, with a lot of data points, this can get visually overwhelming. It's also not really necessary if you don't intend on drawing conclusions about any one data point. 
 
-# further visualization via species grouping
+## grouping in the biplot
 ```
 fviz_pca_ind(iris_pca, 
              label="none", 
