@@ -121,7 +121,7 @@ More information from the Ontario Government on Ticks can be found [here.](https
 #### Stinging Nettle
 We have found stinging nettle in at least one Toronto Park. Stinging nettle is a plant with tiny stinging hairs that can inject histamine into skin when they come into contact. For most people, this is an annoying rash that goes away in a few minutes or hours. However, some people do have a larger reaction. There is antihistamine in the Colias field back to take if you've come in contact with stinging nettle and feel uncomfortable in anyway.
 
-More information on Stinging Nettle can be found [here.].(https://canadianfirstaidcourses.ca/dealing-with-a-stinging-nettle/)
+More information on Stinging Nettle can be found [here.](https://canadianfirstaidcourses.ca/dealing-with-a-stinging-nettle/)
 
 ### Lab Safety 
 TBD
