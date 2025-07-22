@@ -109,7 +109,7 @@ treat gear well when you're in the field and using it, and 2) let me
 know if anything has worn down and needs to be replaced.
 
 #### Ticks 
-Ticks are part of doing lab work in Ontario. You can expect that if you're in the field, even if you're in a park in Toronto, that you will be exposed to ticks. There are ways to keep ourselves safe:
+Ticks are part of doing field work in Ontario. You can expect that if you're in the field, even if you're in a park in Toronto, that you will be exposed to ticks. There are ways to keep ourselves safe:
 * Long pants and long socks, with socks tucked into pants
 * Tick checks after field work. This means changing into street clothes, checking places on your body that ticks like (e.g. armpits, behind knees, hair lines and intimate areas). If you have long hair, consider shaking out your hair. 
 * Ticks can transmit Lyme disease. This means that if you have one attached to your skin, you need to carefully remove it, and ensure that the head is not left in.
@@ -117,6 +117,11 @@ Ticks are part of doing lab work in Ontario. You can expect that if you're in th
 * be aware of the symptoms of Lyme disease, and if you see these symptoms after having been bit by a tick, please consult your doctor. 
 
 More information from the Ontario Government on Ticks can be found [here.](https://www.ontario.ca/page/tick-borne-diseases).
+
+#### Stinging Nettle
+We have found stinging nettle in at least one Toronto Park. Stinging nettle is a plant with tiny stinging hairs that can inject histamine into skin when they come into contact. For most people, this is an annoying rash that goes away in a few minutes or hours. However, some people do have a larger reaction. There is antihistamine in the Colias field back to take if you've come in contact with stinging nettle and feel uncomfortable in anyway.
+
+More information on Stinging Nettle can be found [here.].(https://canadianfirstaidcourses.ca/dealing-with-a-stinging-nettle/)
 
 ### Lab Safety 
 TBD
