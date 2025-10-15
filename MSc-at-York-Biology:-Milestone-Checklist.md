@@ -23,4 +23,22 @@
 * Submit Research Progress Report form to GPA - **Submit after Supervisory Committee meeting.**
     * Must be submitted to [Graduate Progress Report Portal](https://www.yorku.ca/gradstudies/students/current-students/graduate-portals/). 
 
+### Term 3
+Research and Enjoy!
+
+### Term 4
+Research and Enjoy!
+
+### Term 5
+* Third Supervisory Committee meeting - **Done by end of Term 5.**
+* This is probably the term where you're doing the majority of your writing! It's going to feel weird, but your thesis needs to be mostly done by the BEGINNING of Term 6. 
+
+### Term 6
+* Send whole thesis to committee to give comments
+* (Possibly) send whole thesis to committee to give comments again, and fill out [Oral Exam Master form](https://www.yorku.ca/gradstudies/wp-content/uploads/sites/184/2025/07/oral-exam-master-2025-07-16.pdf)
+* Discuss a thesis defence committee with Eryn - this needs to be done at least 8 weeks before defence, because Eryn needs time to contact people to form the committee (defence committee as well as supervisory committee need to sign the Oral Exam Form above). 
+** Defence committee needs to have the thesis 3 weeks (4 for a PhD student) before the defence, as an absolute minimum. 
+
+* **For PhD Students** Obviously later than Term 6, PhD students will need to have [Oral Exam Doctoral](https://www.yorku.ca/gradstudies/wp-content/uploads/sites/184/2025/07/oral-exam-doctoral-2025-07-16.pdf) filled out to be allowed to defend. 
+
 
