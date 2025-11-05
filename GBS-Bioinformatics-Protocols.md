@@ -11,7 +11,7 @@ This is done using an Illumina proprietary software called DRAGEN, which can be 
 More information on how this decompression works is here: [Ora Compression Help](https://help.dragen.illumina.com/product-guides/dragen-v4.3/ora-compression)
 
 ```
-orad -d --gz Library.fastq.ora --ora-reference ~/Downloads/orad_2_6_1/oradata/
+~/Downloads/orad.2.7.0.mac/orad Peromyscus_Library_2_S76_L004_R1_001.fastq.ora -d --ora-reference ~/Downloads/oradata/homo_sapiens/
 
 ```
 
