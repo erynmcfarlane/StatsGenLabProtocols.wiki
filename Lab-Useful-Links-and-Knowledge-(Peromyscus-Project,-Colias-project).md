@@ -15,6 +15,9 @@ https://docs.google.com/spreadsheets/d/1i1opjABjKlnYr8vLKli01mFg2Rp386hwG71BKtpY
 QUBS Data, including Qubit data on completed extractions, barcode layout file, and plating information:
 https://drive.google.com/drive/folders/1UG6Tm5cR1D7DZi73ogAXsmaZZZDOschE?usp=sharing
 
+##Lab ordering and Plastics
+Note that strip caps and 96-well plates should be ordered at the same time (same manufacturer) to ensure the proper fit. 
+
 ## Amanda M's thoughts on organization for the Peromyscus project
 
 ### Metadata Management
@@ -32,6 +35,7 @@ After sequencing data is received and it's time to demultiplex the samples, a ba
 When I choose which barcode plate to use for which R/L plate, I typically try to go in order i.e. R/L plate 1 = Barcode plate 1. This wasn't possible initially as we started R/L for library 1 before receiving all the barcode stock plates from Liz Mandeville. But as a rule, I do odd numbered R/L plates with odd numbered barcode plates, so that it's easier to intuitively know what goes with what and prevent mix ups. Following this rule for the remainder of library 1, the two partial plates 5 & 7 should go with barcode plate 3, and the full R/L plate 6 should go with barcode plate 4. 
 
 It's best if the barcode plates are remade annually, to prevent unequal evaporation in the freezer from concentrating some of the wells more than others. Otherwise, don't touch the stock plates in the freezer. Don't even look at them. Liz and Eryn split on barcodes, so plates 1AB, 2AB, and 3AB are in short plates, wrapped in bubble wrap, in ziploc bags. Plates 4AB, 5AB, and 6AB are ones we've ordered from IDT, so they're in deep plates, with lids held on by elastics. All plates have foil covers on them, which should be replaced with fresh ones each time they're opened. As of Apr. 30th 2024, we're out of foils and we've previously just borrowed them from the Mandeville lab, so a supplier will need to be found for them. _You must always use filter tips when working with the barcodes, both stock plates and working plates!!!_ Specifically, we need the XL (long) 10ul filter tips for working with the deep-well plates, and we don't keep many of them in the lab as we don't use them for much else, so a case of 10 boxes needs to be ordered before remaking the working barcode plates. 
+
 
 ### PCR
 
