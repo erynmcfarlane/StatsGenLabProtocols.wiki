@@ -30,7 +30,7 @@ From within the folder where the library is, this will look like this:
 NB: For the StatsGen Lab Eryn will almost always do this step, as she will set the permissions for the library once it's on cedar.
 
 ```
-rsync -avzh --no-g --no-p Library1-Mouse_Fescue_S1_L008_R1_001.fastq.ora mcfarlas@cedar.computecanada.ca://home/mcfarlas/projects/def-mcfarlas/GBS_libraries
+rsync -avzh --no-g --no-p Colias_Library_1_S53_L003_R1_001.fastq.ora mcfarlas@fir.computecanada.ca://home/mcfarlas/nearline/def-mcfarlas/GBS_libraries
 
 ```
 
