@@ -16,7 +16,9 @@
 7. Using tweezers, insert them into the net, grasping the butterfly’s hindwing, then carefully remove it from the net
 8. How to insert colias into the envelope;
     a. Write butterfly ID on an envelope
-    b. Take a picture of the butterfly using the ID as a background, ensure that the ID is visible in the picture
+    b. Take a picture 
+[Fieldwork datasheet 2024:2025.pdf](https://github.com/user-attachments/files/26612814/Fieldwork.datasheet.2024.2025.pdf)
+of the butterfly using the ID as a background, ensure that the ID is visible in the picture
     c. Using the tweezers insert the folded butterfly into the envelope and seal the envelope
     d. Place into pringle tube
 9. Complete the fieldwork tracking sheet
