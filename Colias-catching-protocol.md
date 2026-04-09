@@ -22,8 +22,8 @@
 9. Complete the fieldwork tracking sheet
     a. Ensure to include weather, time, date, park name, land composition, description, coordinates and number of pedestrians
 
-
-[Fieldwork datasheet - fieldwork datasheet (master copy) (1).pdf](https://github.com/user-attachments/files/26612907/Fieldwork.datasheet.-.fieldwork.datasheet.master.copy.1.pdf)
+Here is the fieldwork datasheet that we use in the field
+[Fieldwork datasheet - fieldwork datasheet.pdf](https://github.com/user-attachments/files/26612907/Fieldwork.datasheet.-.fieldwork.datasheet.master.copy.1.pdf)
 
 
 Here is the fieldwork datasheet of all samples from 2024/2025:
