@@ -27,9 +27,6 @@ Here is the fieldwork datasheet that we use in the field to track the above data
 [Fieldwork datasheet - fieldwork datasheet.pdf](https://github.com/user-attachments/files/26612907/Fieldwork.datasheet.-.fieldwork.datasheet.master.copy.1.pdf)
 
 
-Here is the fieldwork datasheet of all samples from 2024/2025:
-[Fieldwork datasheet 2024:2025.pdf](https://github.com/user-attachments/files/26612814/Fieldwork.datasheet.2024.2025.pdf)
-
 ## What to write on the envelope:
 * Date
 * Time
