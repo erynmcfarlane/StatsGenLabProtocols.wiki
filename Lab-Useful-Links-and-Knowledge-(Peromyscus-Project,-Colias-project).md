@@ -15,6 +15,10 @@ https://docs.google.com/spreadsheets/d/1i1opjABjKlnYr8vLKli01mFg2Rp386hwG71BKtpY
 QUBS Data, including Qubit data on completed extractions, barcode layout file, and plating information:
 https://drive.google.com/drive/folders/1UG6Tm5cR1D7DZi73ogAXsmaZZZDOschE?usp=sharing
 
+ORKIN Data, including Qubit data on completed extractions, barcode layout file, and plating information:
+https://docs.google.com/spreadsheets/d/13vjXzDZD8iJClDNd7zLXPrHYFehPD8WeybeFB0sp0Z8/edit?usp=sharing
+
+
 ##Lab ordering and Plastics
 Note that strip caps and 96-well plates should be ordered at the same time (same manufacturer) to ensure the proper fit. 
 
