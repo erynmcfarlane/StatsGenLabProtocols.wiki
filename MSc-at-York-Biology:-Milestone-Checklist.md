@@ -21,7 +21,7 @@
     * Present progress report to Supervisory Committee. **Recommended format:** Presentation should provide an overview of the research background, the research question, updated methodology, and preliminary results (if any). Make sure to include a section for progress so far, detailing what was completed and if there were areas to improve. Include a revised timeline.  
     * Need to send a written progress report to committee members at least one week prior to the meeting!
 * Submit Research Progress Report form to GPA - **Submit after Supervisory Committee meeting.**
-    * Must be submitted to [Graduate Progress Report Portal](https://www.yorku.ca/gradstudies/students/current-students/graduate-portals/). 
+    * Must be submitted to [Graduate Progress Report Portal](https://forms.office.com/pages/responsepage.aspx?id=GBNTNBFw1E-H8KQ4FsSb0GRx-QKSZalIqEemIYnB0EpUOEs2NFJYTFozTk9ZN1c5TUhTV1RRSk1XNC4u&route=shorturl). 
 
 ### Term 3
 Research and Enjoy!
