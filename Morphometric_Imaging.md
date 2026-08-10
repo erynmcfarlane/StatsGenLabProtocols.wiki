@@ -1,5 +1,5 @@
 # Morphometric Imaging protocol
-# Below is the protocol for imaging
+## Below is the protocol for imaging
 
 1. Turn on the Camera 
 2. Take Colias out from the freezer and allow the Colias to thaw for 10 minutes.
