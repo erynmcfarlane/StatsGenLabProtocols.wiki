@@ -5,6 +5,7 @@
 * Take any required health and safety training for research and TA assignments - **Done in Aug/Sept (if started in Fall).** 
 * Enroll in BIOL 6021 for the winter. MSc students must take a minimum of 6 credits from Biology Graduate Courses, including one of BIOL 5038, BIOL 5086, or BIOL 5100. (Please note: There are other graduate courses that can be taken which contribute to the 6 credit total) - **Done by Year 2, Term 2 (HIGHLY RECOMMEND FINISHING THE COURSE REQUIREMENTS DURING YEAR 1).**
 * Form an MSc Supervisory Committee - Two members from the Department of Biology and submit signed Supervisory Committee Approval form to GPA - **Done by Nov 1st (if started in Fall).**
+- To do this, you need to sign into [this link](https://www.yorku.ca/gradstudies/students/current-students/graduate-portals/) and clink on 'Tasks' in the left hand sidebar and scroll down. 
 * Draft a research proposal for your Supervisory Committee - **Done by end of Term 1.**
 * Hold your first Supervisory Committee meeting - **Done by end of Term 1.**
     * Send the preliminary research proposal to members of Supervisory Committee ahead of time (1 week minimum).
